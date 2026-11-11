@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap''https://fonts.googleapis.com/css2?family=Mukta+Vaani:wght@200;300;400;500;600;700;800&family=Mukta:wght@200;300;400;500;600;700;800&display=swap');
+body {
+    background-color: #fffffb;
+    color: #274c77;
+    font-family: "Mukta", sans-serif;
+    text-align: center;
+}
+h1{
+    color:#6096ba;
+    text-align: center;
+    font-size: xx-large;
+    letter-spacing: 0.1cm;
+    text-shadow: 2px 2px 4px gray;
+    font-family: "Mukta Vaani", sans-serif;
+}
+h2{
+    color:#6096ba;
+    font-family: "Mukta Vaani", sans-serif;
+}
+a{  
+    color: #a3cef1;
+    text-decoration:none;
+    font-weight: bold;
+    font-style: italic;
+}
+p{
+    text-align: left;
+    line-height: 1.6;
+}
+dl{
+    text-align: left;
+}
+ul{
+    text-align: left;
+}
