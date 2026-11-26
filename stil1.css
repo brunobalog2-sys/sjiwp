@@ -18,7 +18,7 @@ h2{
     font-family: "Mukta", sans-serif;
 }
 a{  
-    color: #a3cef1;
+    color: saddlebrown;
     text-decoration:none;
     font-weight: bold;
     font-style: italic;
@@ -32,4 +32,10 @@ dl{
 }
 ul{
     text-align: left;
+}
+.html{
+    background-color: thistle;
+}
+.css{
+    background-color: aquamarine;
 }
