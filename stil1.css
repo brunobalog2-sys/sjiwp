@@ -1,9 +1,13 @@
+* { box-sizing: border-box; }
 @import url('https://fonts.googleapis.com/css2?family=Mukta:wght@200;300;400;500;600;700;800&display=swap');
 body {
     background-color: #fffffb;
     color: #274c77;
     font-family: "Mukta", sans-serif;
     text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
 }
 h1{
     color:#6096bb;
